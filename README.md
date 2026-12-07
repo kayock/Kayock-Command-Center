@@ -1,0 +1,3 @@
+# Kayock Command Center 1.1.0
+
+Local fleet dashboard and Computer Interface Edition. Run `python server.py 8002` and open http://127.0.0.1:8002/. Python 3 only, no third-party dependencies. Edit config.json for application cards and LAN addresses. The fixed local speech adapter uses the federation_computer voice. Enable Speak responses to hear audio. Browser microphone recognition may use an online provider and requires localhost or HTTPS. No always-on listening. Application launch commands return links. For LAN deployment use a reverse proxy, preserve the legacy homepage, update local-only routes, and restrict speech endpoint access to authorized LAN users. Telemetry is read-only. No credentials included.
