@@ -1,0 +1,287 @@
+{
+  "version": "1.1.0",
+  "fleet": "http://10.0.0.202:5000/metrics",
+  "legacy": "http://10.0.0.202:3002/",
+  "apps": [
+    {
+      "id": "ai-lab",
+      "name": "AI Lab",
+      "category": "AI & Agents",
+      "host": "Station",
+      "url": "http://10.0.0.202:3010/",
+      "description": "Local AI experimentation",
+      "icon": "brain",
+      "repo": null
+    },
+    {
+      "id": "als",
+      "name": "Autonomous Loop Studio",
+      "category": "AI & Agents",
+      "host": "Portable",
+      "url": "http://10.0.0.45:8796/",
+      "description": "Bryce swarm mission control",
+      "icon": "orbit",
+      "repo": null
+    },
+    {
+      "id": "arena",
+      "name": "Black Arena",
+      "category": "AI & Agents",
+      "host": "Station",
+      "url": "http://10.0.0.202:8787/",
+      "description": "AI competitions",
+      "icon": "swords",
+      "repo": null
+    },
+    {
+      "id": "samwise",
+      "name": "Samwise Companion",
+      "category": "AI & Agents",
+      "host": "Windows",
+      "url": "http://127.0.0.1:8787/",
+      "description": "Windows-only companion",
+      "icon": "bot",
+      "repo": null
+    },
+    {
+      "id": "writer",
+      "name": "Kayock Writer",
+      "category": "Creative & Simulation",
+      "host": "Station",
+      "url": "http://10.0.0.202:8768/",
+      "description": "Writing studio",
+      "icon": "pen",
+      "repo": null
+    },
+    {
+      "id": "saturday",
+      "name": "Saturday Multiverse",
+      "category": "Creative & Simulation",
+      "host": "Station",
+      "url": "http://10.0.0.202:8788/",
+      "description": "Worldbuilding and simulation",
+      "icon": "globe",
+      "repo": null
+    },
+    {
+      "id": "starship",
+      "name": "Starship Designer",
+      "category": "Creative & Simulation",
+      "host": "Windows",
+      "url": "http://127.0.0.1:8001/",
+      "description": "3D spacecraft construction · 0.2.0",
+      "icon": "rocket",
+      "repo": "https://github.com/kayock/Kayock-Starship-Designer/tree/3d-shipyard"
+    },
+    {
+      "id": "toolkit",
+      "name": "Universal IT Toolkit",
+      "category": "Development & IT",
+      "host": "Windows",
+      "url": "http://127.0.0.1:8000/",
+      "description": "17 local IT utilities · 0.1.0",
+      "icon": "tools",
+      "repo": "https://github.com/kayock/Kayock-Universal-IT-Toolkit"
+    },
+    {
+      "id": "universe",
+      "name": "Universe Simulator",
+      "category": "Creative & Simulation",
+      "host": "Station",
+      "url": null,
+      "description": "Existing homepage installation — launch route needs confirmation",
+      "icon": "planet",
+      "repo": null
+    },
+    {
+      "id": "calculator",
+      "name": "Scientific Calculator",
+      "category": "Development & IT",
+      "host": "Station",
+      "url": null,
+      "description": "Existing deployment — launch route needs confirmation",
+      "icon": "calc",
+      "repo": null
+    },
+    {
+      "id": "fleet",
+      "name": "Fleet Monitor",
+      "category": "Development & IT",
+      "host": "Station",
+      "url": "http://10.0.0.202:5000/",
+      "description": "Fleet health and model management",
+      "icon": "pulse",
+      "repo": null
+    },
+    {
+      "id": "coderaven",
+      "name": "CodeRaven",
+      "category": "Development & IT",
+      "host": "Station",
+      "url": "http://10.0.0.202:8420/",
+      "description": "Code auditing",
+      "icon": "shield",
+      "repo": null
+    },
+    {
+      "id": "localforge",
+      "name": "LocalForge",
+      "category": "Development & IT",
+      "host": "Station",
+      "url": null,
+      "description": "Desktop IDE — no confirmed LAN web UI",
+      "icon": "code",
+      "repo": null
+    },
+    {
+      "id": "forgejo",
+      "name": "Forgejo",
+      "category": "Development & IT",
+      "host": "Station",
+      "url": "http://10.0.0.202:3000/",
+      "description": "Local Git repositories",
+      "icon": "git",
+      "repo": null
+    },
+    {
+      "id": "kuma",
+      "name": "Uptime Kuma",
+      "category": "Development & IT",
+      "host": "Station",
+      "url": "http://10.0.0.202:3001/",
+      "description": "Service availability monitoring",
+      "icon": "pulse",
+      "repo": null
+    },
+    {
+      "id": "support",
+      "name": "Kayock Support Desk",
+      "category": "Development & IT",
+      "host": "Portable",
+      "url": "http://10.0.0.45:8780/",
+      "description": "IT support workspace",
+      "icon": "tools",
+      "repo": null
+    },
+    {
+      "id": "nomad",
+      "name": "Project NOMAD",
+      "category": "Knowledge & Media",
+      "host": "Portable",
+      "url": "http://10.0.0.45:8080/",
+      "description": "Offline knowledge library",
+      "icon": "book",
+      "repo": null
+    },
+    {
+      "id": "kiwix",
+      "name": "Kiwix",
+      "category": "Knowledge & Media",
+      "host": "Portable",
+      "url": "http://10.0.0.45:8090/",
+      "description": "Offline reference library",
+      "icon": "book",
+      "repo": null
+    },
+    {
+      "id": "komga",
+      "name": "Komga",
+      "category": "Knowledge & Media",
+      "host": "Windows",
+      "url": "http://10.0.0.104:25600/",
+      "description": "Comics and books",
+      "icon": "book",
+      "repo": null
+    },
+    {
+      "id": "plex",
+      "name": "Plex",
+      "category": "Knowledge & Media",
+      "host": "Windows",
+      "url": "http://10.0.0.104:32400/web/",
+      "description": "Media library",
+      "icon": "play",
+      "repo": null
+    },
+    {
+      "id": "immich",
+      "name": "Immich",
+      "category": "Knowledge & Media",
+      "host": "Station",
+      "url": "http://10.0.0.202:2283/",
+      "description": "Photo library",
+      "icon": "image",
+      "repo": null
+    },
+    {
+      "id": "paperless",
+      "name": "Paperless",
+      "category": "Knowledge & Media",
+      "host": "Portable",
+      "url": "http://10.0.0.45:8770/",
+      "description": "Document archive",
+      "icon": "book",
+      "repo": null
+    },
+    {
+      "id": "audiobooks",
+      "name": "Audiobookshelf",
+      "category": "Knowledge & Media",
+      "host": "Station",
+      "url": "http://10.0.0.202:13378/",
+      "description": "Audiobook library",
+      "icon": "audio",
+      "repo": null
+    },
+    {
+      "id": "homepage",
+      "name": "Original Homepage",
+      "category": "Infrastructure",
+      "host": "Station",
+      "url": "http://10.0.0.202:3002/",
+      "description": "Existing widgets and integrations",
+      "icon": "home",
+      "repo": null
+    },
+    {
+      "id": "stirling",
+      "name": "Stirling PDF",
+      "category": "Development & IT",
+      "host": "Station",
+      "url": "http://10.0.0.202:8400/",
+      "description": "PDF tools",
+      "icon": "book",
+      "repo": null
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "category": "Creative & Simulation",
+      "host": "Station",
+      "url": "http://10.0.0.202:8440/",
+      "description": "Diagramming and whiteboard",
+      "icon": "pen",
+      "repo": null
+    },
+    {
+      "id": "vikunja",
+      "name": "Vikunja",
+      "category": "Development & IT",
+      "host": "Station",
+      "url": "http://10.0.0.202:3456/",
+      "description": "Tasks and projects",
+      "icon": "check",
+      "repo": null
+    },
+    {
+      "id": "mealie",
+      "name": "Mealie",
+      "category": "Knowledge & Media",
+      "host": "Station",
+      "url": "http://10.0.0.202:9925/",
+      "description": "Recipe library",
+      "icon": "book",
+      "repo": null
+    }
+  ]
+}
